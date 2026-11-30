@@ -1,21 +1,21 @@
 ## Aurora
 
-[![PHPUnit](https://github.com/SindlaXYZ/Aurora/actions/workflows/phpunit.yml/badge.svg?branch=8.1)](https://github.com/SindlaXYZ/Aurora/actions?query=branch%3A8.1) ![PHPUnitTests](https://github.com/SindlaXYZ/aurora/blob/8.1/.github/badges/phpunit.svg?raw=true) ![PHPUnitStatements](https://github.com/SindlaXYZ/aurora/blob/8.1/.github/badges/statements.svg?raw=true) ![PHPUnitCoverage](https://github.com/SindlaXYZ/aurora/blob/8.1/.github/badges/coverage.svg?raw=true) [![Forbidden Files](https://github.com/SindlaXYZ/Aurora/actions/workflows/forbidden-files.yml/badge.svg?branch=8.1)](https://github.com/SindlaXYZ/Aurora/actions/workflows/forbidden-files.yml) [![Last Commit](https://github.com/SindlaXYZ/aurora/blob/8.1/.github/badges/last-commit.svg?raw=true)](https://github.com/SindlaXYZ/Aurora/tree/8.1) [![Latest Version](https://github.com/SindlaXYZ/aurora/blob/8.1/.github/badges/tag.svg?raw=true)](https://github.com/SindlaXYZ/Aurora/releases?q=v8.1&expanded=true)
+[![PHPUnit](https://github.com/SindlaXYZ/Aurora/actions/workflows/phpunit.yml/badge.svg?branch=8.2)](https://github.com/SindlaXYZ/Aurora/actions?query=branch%3A8.2) ![PHPUnitTests](https://github.com/SindlaXYZ/aurora/blob/8.2/.github/badges/phpunit.svg?raw=true) ![PHPUnitStatements](https://github.com/SindlaXYZ/aurora/blob/8.2/.github/badges/statements.svg?raw=true) ![PHPUnitCoverage](https://github.com/SindlaXYZ/aurora/blob/8.2/.github/badges/coverage.svg?raw=true) [![Forbidden Files](https://github.com/SindlaXYZ/Aurora/actions/workflows/forbidden-files.yml/badge.svg?branch=8.2)](https://github.com/SindlaXYZ/Aurora/actions/workflows/forbidden-files.yml) [![Last Commit](https://github.com/SindlaXYZ/aurora/blob/8.2/.github/badges/last-commit.svg?raw=true)](https://github.com/SindlaXYZ/Aurora/tree/8.2) [![Latest Version](https://github.com/SindlaXYZ/aurora/blob/8.2/.github/badges/tag.svg?raw=true)](https://github.com/SindlaXYZ/Aurora/releases?q=v8.2&expanded=true)
 
-![PHPUnitCoverageTrend](https://github.com/SindlaXYZ/aurora/blob/8.1/.github/badges/coverage-trend.svg?raw=true)
+![PHPUnitCoverageTrend](https://github.com/SindlaXYZ/aurora/blob/8.2/.github/badges/coverage-trend.svg?raw=true)
 
 ## Installation
 
 The Aurora package is Packagist ready, and Composer can be used to install it (PHP 8.4+ required).
 
 ```bash
-composer require sindla/aurora:8.1.*
+composer require sindla/aurora:8.2.*
 ```
 
 The x-dev flag can be used to install the development version:
 
 ```bash
-composer require sindla/aurora:8.1.x-dev
+composer require sindla/aurora:8.2.x-dev
 ```
 
 ## Configuration
@@ -346,9 +346,9 @@ composer install
 
 mkdir symfony/
 cd symfony/
-composer create-project symfony/skeleton:8.1.* . --no-cache
+composer create-project symfony/skeleton:8.2.* . --no-cache
 yes | composer require symfony/webapp-pack
-yes | composer require sindla/aurora:8.1.x-dev -W --no-cache --no-progress
+yes | composer require sindla/aurora:8.2.x-dev -W --no-cache --no-progress
 yes | composer require phpunit/phpunit:^12.4 -W --dev --no-progress
 yes | composer require dama/doctrine-test-bundle:^8.6 -W --dev --no-progress
 php vendor/bin/phpunit -c phpunit.dist.xml vendor/sindla/aurora/tests/
